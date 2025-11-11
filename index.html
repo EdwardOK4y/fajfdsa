@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devo ou Não Clicar? Guia Prático contra Phishing e Golpes</title>
+  <meta name="description" content="Guia prático sobre LGPD, phishing e golpes digitais — entenda riscos, direitos e como se proteger." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden>DN</div>
+      <div>
+        <h1>Devo ou Não Clicar? <small class="badge">Guia Prático contra Phishing e Golpes</small></h1>
+        <p class="lead">Entenda a LGPD, saiba identificar mensagens suspeitas e proteja seus dados pessoais online.</p>
+      </div>
+    </header>
+
+    <main class="card" id="conteudo">
+      <section id="lgpd">
+        <h2>O que é a LGPD?</h2>
+        <p>A Lei Geral de Proteção de Dados (LGPD) protege as informações pessoais das pessoas. No mundo digital, isso significa que empresas e sites devem tratar seus dados com responsabilidade — e você tem direitos sobre como eles são usados.</p>
+        <div class="grid">
+          <div class="tip">
+            <strong>Direitos principais</strong>
+            <ul>
+              <li>Acesso aos dados</li>
+              <li>Correção de informações</li>
+              <li>Excluir dados (direito ao esquecimento)</li>
+              <li>Transparência sobre o uso</li>
+            </ul>
+          </div>
+          <div class="tip danger">
+            <strong>Por que a LGPD importa contra golpes?</strong>
+            <p>Golpistas tentam obter dados pessoais (CPF, senhas, cartões). Se empresas não cuidam bem dos seus dados, esses dados podem vazar e facilitar fraudes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="phishing">
+        <h2>O que é phishing?</h2>
+        <p>Phishing é quando alguém finge ser outra pessoa ou empresa (banco, app, escola) para enganar você e conseguir informações ou dinheiro.</p>
+        <div class="grid">
+          <div class="tip">
+            <strong>Exemplos:</strong>
+            <ul>
+              <li>Mensagem urgente do banco pedindo senha</li>
+              <li>Link que promete prêmio, mas pede dados</li>
+              <li>E-mail que imita um site oficial com URL parecida</li>
+            </ul>
+          </div>
+          <div class="tip">
+            <strong>Como agem:</strong>
+            <ul>
+              <li>Medo ou pressa: pedem ação imediata</li>
+              <li>Links falsos: parecem verdadeiros</li>
+              <li>Anexos com vírus</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="identificar">
+        <h2>Como identificar mensagens suspeitas</h2>
+        <ul>
+          <li>Erros de português ou frases estranhas;</li>
+          <li>Links que não combinam com o site oficial (passe o mouse e veja a URL);</li>
+          <li>Pedidos de senha, CPF ou código de verificação por mensagem;</li>
+          <li>Remetente com endereço estranho ou que imita um oficial com pequenas mudanças;</li>
+          <li>Pressão para pagar ou autorizar algo imediatamente.</li>
+        </ul>
+      </section>
+
+      <section id="checklist">
+        <h2>Checklist rápido — antes de clicar</h2>
+        <div class="checklist">
+          <label class="check"><input type="checkbox" disabled> A mensagem veio do app ou site oficial?</label>
+          <label class="check"><input type="checkbox" disabled> Há pedido de senha, código ou dados sensíveis?</label>
+          <label class="check"><input type="checkbox" disabled> O link tem URL estranha (domínio diferente)?</label>
+          <label class="check"><input type="checkbox" disabled> Há pressão para agir rápido?</label>
+        </div>
+        <p style="margin-top:8px;color:var(--muted)">Se alguma resposta for <strong>sim</strong>, não clique. Entre no app/serviço direto pelo site oficial ou ligue para o número da empresa.</p>
+      </section>
+
+      <section id="acao">
+        <h2>Se você caiu em um golpe — passos imediatos</h2>
+        <ol>
+          <li>Troque senhas e ative a autenticação de dois fatores;</li>
+          <li>Bloqueie cartões e avise o banco;</li>
+          <li>Registre boletim de ocorrência e guarde evidências (prints, e-mails);</li>
+          <li>Cancele contas comprometidas e avise contatos se o golpe veio do seu número;</li>
+          <li>Peça à empresa que hospedou o golpe a exclusão dos seus dados, com base na LGPD.</li>
+        </ol>
+      </section>
+
+      <section id="recursos">
+        <h2>Recursos úteis</h2>
+        <p>Endereços e termos que você pode usar:</p>
+        <ul>
+          <li>Denunciar ao Procon e à Autoridade Nacional de Proteção de Dados (ANPD);</li>
+          <li>Contato com seu banco e bloqueio de transações;</li>
+          <li>Consultar sites oficiais para confirmar comunicações (não clique em links suspeitos).</li>
+        </ul>
+      </section>
+
+      <section id="quiz">
+        <h2>Mini-quiz — teste rápido</h2>
+        <div class="quiz">
+          <p><strong>Você recebeu um e-mail: "Atualize sua senha agora" com um link. O que fazer?</strong></p>
+          <button onclick="quizAnswer(1)">Clicar no link e atualizar</button>
+          <button onclick="quizAnswer(2)">Entrar no site oficial pelo navegador e checar</button>
+          <div id="quizResult" class="result sr-only" role="status" aria-live="polite"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="card side">
+      <nav class="toc">
+        <a href="#lgpd">LGPD — por que importa</a>
+        <a href="#phishing">O que é phishing</a>
+        <a href="#identificar">Como identificar</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#acao">Se for golpe</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+
+      <div style="height:12px"></div>
+
+      <div class="card" style="padding:14px;">
+        <h3 style="margin:0 0 8px 0">Dica rápida</h3>
+        <p style="margin:0;color:var(--muted)">Nunca forneça códigos de verificação, senha ou dados de cartão por mensagem. Empresas legítimas não pedem isso por e-mail/WhatsApp.</p>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div class="card" style="padding:14px;">
+        <h3 style="margin:0 0 8px 0">Simulador</h3>
+        <p style="margin:0;color:var(--muted)">Passe o cursor sobre os links (ou pressione longamente no celular) para ver a URL verdadeira.</p>
+      </div>
+    </aside>
+
+    <footer>
+      <div>Feito para escolas e crianças — linguagem simples para aprender a se proteger. &middot; <small>Não é aconselhamento legal, consulte um responsável ou profissional para ações legais.</small></div>
+    </footer>
+  </div>
+
+  <script>
+    function quizAnswer(opt){
+      const r = document.getElementById('quizResult');
+      r.classList.remove('sr-only');
+      if(opt===2){
+        r.innerHTML = '<strong>Correto!</strong> Entre no site oficial pelo navegador e verifique por lá. Nunca clique diretamente em links suspeitos.';
+      } else {
+        r.innerHTML = '<strong>Atenção:</strong> clicar pode ser perigoso. Sempre acesse o serviço diretamente pelo site oficial.';
+      }
+      setTimeout(()=>{r.scrollIntoView({behavior:'smooth',block:'center'})},100);
+    }
+  </script>
+</body>
+</html>
